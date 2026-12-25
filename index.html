@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>VEXORA: 22 of 26 FPS tweaks didn’t move the 1% lows in one CS2 test</title>
+<title>VEXORA</title>
 <meta name="description" content="A free, open-source Windows and CS2 optimizer that marks every tweak as measured or only plausible and can undo the settings it changes. In a public CS2 test, 22 of 26 tweaks made no difference to 1% lows.">
-<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <meta property="og:title" content="VEXORA: 22 of 26 FPS tweaks didn’t move the 1% lows in one CS2 test">
 <meta property="og:description" content="Three raised the lows, one made them worse. See all 26 results.">
 <meta property="og:image" content="https://vexora-app.github.io/assets/og.png">
@@ -16,19 +16,19 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
 ::selection{background:var(--accent);color:#04120a}
-a{color:#5ccf7b;text-underline-offset:3px}a:hover{color:#8fe3a6}
+a{color:#5ccf7b;text-underline-offset:3px}@media (hover:hover){a:hover{color:#8fe3a6}}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
 .nb{white-space:nowrap}b,.num{font-variant-numeric:tabular-nums}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:20px;height:60px}
-.brand{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--text);text-decoration:none;font-weight:600;letter-spacing:.2em;font-size:15px}.brand:hover{color:var(--text)}
+.brand{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--text);text-decoration:none;font-weight:600;letter-spacing:.2em;font-size:15px}@media (hover:hover){.brand:hover{color:var(--text)}}
 nav{margin-left:auto;display:flex;align-items:center;gap:24px}
-.links{display:flex;gap:24px}.links a{color:var(--muted);text-decoration:none;font-size:15px;display:inline-flex;align-items:center;min-height:44px}.links a:hover{color:var(--text)}
+.links{display:flex;gap:24px}.links a{color:var(--muted);text-decoration:none;font-size:15px;display:inline-flex;align-items:center;min-height:44px}@media (hover:hover){.links a:hover{color:var(--text)}}
 .menu{display:none}.menu .x,.menu[aria-expanded="true"] .o{display:none}.menu[aria-expanded="true"] .x{display:inline}
 .lang{flex:none;display:flex;border:1px solid #2c3936;border-radius:8px;overflow:hidden}
 .lang button,.menu{background:none;border:0;color:var(--muted);padding:0 12px;min-height:44px;min-width:44px;font:inherit;font-size:14px;cursor:pointer}
-.lang button:hover,.menu:hover{color:var(--text)}.lang button[aria-pressed="true"]{background:var(--accent-d);color:#fff}
+@media (hover:hover){.lang button:hover,.menu:hover{color:var(--text)}}.lang button[aria-pressed="true"]{background:var(--accent-d);color:#fff}
 h1{font-size:clamp(34px,4.5vw,54px);line-height:1.06;margin:0;letter-spacing:-.03em;font-weight:700;text-wrap:balance}
 h2{text-wrap:balance;font-size:clamp(28px,3.4vw,38px);line-height:1.14;margin:0 0 14px;letter-spacing:-.02em}
 h3{margin:0;font-size:20px;line-height:1.3}
@@ -38,7 +38,7 @@ html[lang="ru"] h1{font-size:clamp(31px,3.9vw,46px)}
 .lead{color:var(--soft);font-size:18px;margin:0;max-width:35em}
 .cta{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:9px;text-decoration:none;font-weight:600;background:var(--accent);color:#04120a}
-.btn:hover{background:#5ccf7b;color:#04120a}.btn:active{background:#35a354}
+@media (hover:hover){.btn:hover{background:#5ccf7b;color:#04120a}}.btn:active{background:#35a354}
 .cta small{font-size:15px;color:var(--muted);max-width:19em}
 .cta small a{display:inline-block;padding:12px 0}
 /* plot */
@@ -88,7 +88,7 @@ section{padding:80px 0;border-top:1px solid var(--line)}
 .no div{padding:20px 0;border-top:1px solid var(--line)}.no p{margin:4px 0 0;color:var(--soft)}
 .ref{margin-top:48px}.ref>p{margin:4px 0 16px;color:var(--soft)}.ref>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;align-items:start}
 details{border-top:1px solid var(--line)}summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:48px;padding:8px 0;line-height:1.35}summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:9px;height:9px;margin:-4px 4px 0 0;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}details[open] summary::after{transform:rotate(225deg);margin-top:4px}summary:hover{color:#8fe3a6}details p{margin:0 32px 16px 0;color:var(--soft);font-size:15.5px}
+summary::after{content:"";flex:none;width:9px;height:9px;margin:-4px 4px 0 0;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}details[open] summary::after{transform:rotate(225deg);margin-top:4px}@media (hover:hover){summary:hover{color:#8fe3a6}}details p{margin:0 32px 16px 0;color:var(--soft);font-size:15.5px}
 .status{margin-top:56px}.status ul{margin:12px 0 0;padding:0;list-style:none}.status li{padding:12px 0;border-top:1px solid var(--line);color:var(--soft);display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:4px 32px}.status li b{color:var(--text);font-weight:600}
 .try{margin:0;padding:0;list-style:none;counter-reset:n}.try li{display:grid;grid-template-columns:44px minmax(0,300px) minmax(0,1fr);gap:4px 24px;padding:22px 0;border-top:1px solid var(--line);counter-increment:n}.try li::before{content:counter(n);font-size:24px;line-height:1.2;font-weight:700;color:var(--muted)}.try p{margin:0;color:var(--soft);max-width:44em}
 .next{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px 20px;align-items:center}.next p{margin:0;color:var(--soft)}
@@ -111,6 +111,7 @@ html[lang="en"] [data-l="en"],html[lang="ru"] [data-l="ru"]{display:revert}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 .next p a{display:inline-block;padding:11px 0;margin-right:24px}.next .go{width:100%;margin-top:-12px}
+html{-webkit-tap-highlight-color:transparent}
 </style>
 </head>
 <body>
@@ -245,7 +246,7 @@ html[lang="en"] [data-l="en"],html[lang="ru"] [data-l="ru"]{display:revert}
 <script>
 (function(){
   var h=document.documentElement,B=document.querySelectorAll('[data-set]'),T={en:'VEXORA: 22 of 26 FPS tweaks didn’t move the 1% lows in one CS2 test',ru:'VEXORA: в одном тесте CS2 22 из 26 твиков не сдвинули 1% lows'},A={en:'Dot plot of 26 tweaks. On 1% lows 22 are within noise, on average FPS 21. Left and right arrow keys read each dot. The full list is below.',ru:'График из 26 твиков. По 1% lows 22 в пределах шума, по среднему FPS 21. Стрелки влево и вправо читают точки по одной. Полный список ниже.'},N={core0:[["CS2 off CPU core 0","1% lows +7.2%, average +2.2%"],["CS2 без ядра 0 процессора","1% lows +7,2%, среднее +2,2%"]],virt_off:[["Virtualization and kernel protection off","1% lows +0.7%, average +15.0%"],["Виртуализация и защита ядра выключены","1% lows +0,7%, среднее +15,0%"]],game_mode_off:[["Game Mode off","1% lows −1.0%, average −0.2%"],["Игровой режим выключен","1% lows −1,0%, среднее −0,2%"]],debloat:[["Debloat script","1% lows −1.8%, average −0.7%"],["Скрипт debloat","1% lows −1,8%, среднее −0,7%"]],defender_off:[["Defender off","1% lows +0.2%, average 0.0%"],["Defender выключен","1% lows +0,2%, среднее 0,0%"]],power_plan:[["Ultimate Performance power plan","1% lows +1.0%, average +0.2%"],["Схема питания Ultimate Performance","1% lows +1,0%, среднее +0,2%"]],fullscreen:[["Exclusive fullscreen","1% lows −0.1%, average +0.3%"],["Эксклюзивный полный экран","1% lows −0,1%, среднее +0,3%"]],chipset:[["Chipset driver update","1% lows −0.3%, average +0.1%"],["Новый драйвер чипсета","1% lows −0,3%, среднее +0,1%"]],sensors_off:[["Monitoring apps closed","1% lows +0.6%, average +0.7%"],["Мониторинг закрыт","1% lows +0,6%, среднее +0,7%"]],tpm_off:[["TPM off","1% lows −1.3%, average −0.6%"],["TPM выключен","1% lows −1,3%, среднее −0,6%"]],dsc_off:[["Monitor DSC off","1% lows +0.5%, average +0.2%"],["DSC монитора выключен","1% lows +0,5%, среднее +0,2%"]],gpu_oc:[["GPU overclock","1% lows +0.4%, average +2.0%"],["Разгон видеокарты","1% lows +0,4%, среднее +2,0%"]],cooling:[["Fans at maximum","1% lows +0.4%, average +0.4%"],["Вентиляторы на максимум","1% lows +0,4%, среднее +0,4%"]],mem_profile:[["XMP / EXPO memory profile","1% lows +2.3%, average +0.9%"],["Профиль памяти XMP / EXPO","1% lows +2,3%, среднее +0,9%"]],mem_tune:[["Manual memory timings","1% lows +1.6%, average +0.9%"],["Ручные тайминги памяти","1% lows +1,6%, среднее +0,9%"]],bios_update:[["BIOS update","1% lows +0.8%, average 0.0%"],["Обновление BIOS","1% lows +0,8%, среднее 0,0%"]],bclk:[["Base clock 101","1% lows +1.3%, average +0.3%"],["Шина BCLK 101","1% lows +1,3%, среднее +0,3%"]],llc:[["Load-Line Calibration: Extreme","1% lows −0.7%, average −0.3%"],["Load-Line Calibration: Extreme","1% lows −0,7%, среднее −0,3%"]],pbo_200:[["PBO, +200 MHz (Ryzen)","1% lows +3.3%, average +1.7%"],["PBO, +200 МГц (Ryzen)","1% lows +3,3%, среднее +1,7%"]],curve_optimizer:[["Curve Optimizer −35","1% lows −0.9%, average −0.2%"],["Curve Optimizer −35","1% lows −0,9%, среднее −0,2%"]],curve_shaper:[["Curve Shaper (Ryzen)","1% lows −3.6%, average −2.7%"],["Curve Shaper (Ryzen)","1% lows −3,6%, среднее −2,7%"]],scalar:[["PBO Scalar 10X","1% lows +0.2%, average +0.1%"],["PBO Scalar 10X","1% lows +0,2%, среднее +0,1%"]],fclk:[["FCLK 2100","1% lows −1.9%, average −1.0%"],["FCLK 2100","1% lows −1,9%, среднее −1,0%"]],core_tuning:[["Core Tuning: Legacy","1% lows +0.3%, average +0.3%"],["Core Tuning: Legacy","1% lows +0,3%, среднее +0,3%"]],x3d_mode:[["X3D Mode","1% lows +1.1%, average 0.0%"],["X3D Mode","1% lows +1,1%, среднее 0,0%"]],tweakers:[["“Tweakers settings” BIOS preset","1% lows −0.2%, average +14.1%"],["Набор BIOS «Tweakers settings»","1% lows −0,2%, среднее +14,1%"]]};
-  function set(l,save){h.lang=l;document.getElementById('plot').setAttribute('aria-label',A[l]);document.title=T[l];B.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});if(save)try{localStorage.setItem('vx-lang',l)}catch(e){}}
+  function set(l,save){h.lang=l;document.getElementById('plot').setAttribute('aria-label',A[l]);document.title='VEXORA';B.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});if(save)try{localStorage.setItem('vx-lang',l)}catch(e){}}
   B.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set,1)})});
   var l=null;try{l=localStorage.getItem('vx-lang')}catch(e){}
   set(l==='en'||l==='ru'?l:/^ru/i.test(navigator.language||'')?'ru':'en');
